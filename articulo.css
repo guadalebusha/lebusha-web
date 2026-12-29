@@ -1,0 +1,193 @@
+/* ===========================================================================
+   LEBUSHA · páginas de artículo
+   ---------------------------------------------------------------------------
+   Los tokens de la landing de verdad (burdeos, hueso, terracota), no los grises
+   de `legal.css`, que son anteriores al cambio de paleta. Las dos fuentes van
+   servidas desde este dominio: **cero peticiones a terceros**, igual que la
+   portada, que es lo que permite que no haya banner de cookies.
+   ========================================================================= */
+
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('/fonts/instrumentserif-400-latin.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-var-latin.woff2') format('woff2-variations');
+  font-weight: 300 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --surface-base: #ffffff;
+  --surface-subtle: #f7f2e7;   /* hueso */
+  --surface-dark: #280a1b;     /* burdeos casi negro */
+  --surface-terracota: #f3e8e2;
+
+  --ink-primary: #280a1b;
+  --ink-secondary: #6b6257;    /* ash */
+  --ink-claro: #fafaf8;
+
+  --accent-primary: #7a5a47;   /* bronce */
+  --clave: #a8432b;            /* terracota oscuro · sobre blanco y hueso */
+  --clave-oscuro: #e2725b;     /* terracota anaranjado · sobre el burdeos */
+
+  --line-soft: #e6dcc9;
+  --line-firm: #dccfc0;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--surface-base);
+  color: var(--ink-primary);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.envoltorio { margin: 0 auto; max-width: 760px; padding: 0 20px; }
+@media (min-width: 768px) { .envoltorio { padding: 0 32px; } }
+
+/* --- La barra ------------------------------------------------------------ */
+.barra {
+  background: var(--surface-dark);
+  color: var(--ink-claro);
+  padding: 14px 0;
+}
+.barra .envoltorio {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  max-width: 1200px;
+}
+.marca {
+  color: var(--ink-claro); text-decoration: none;
+  font-size: 15px; font-weight: 500; letter-spacing: 0.22em;
+}
+.marca small {
+  display: block; font-size: 9px; letter-spacing: 0.18em;
+  color: var(--clave-oscuro); text-transform: uppercase; margin-top: 2px;
+}
+.volver { color: #cfc6bb; text-decoration: none; font-size: 13px; }
+.volver:hover { color: var(--ink-claro); }
+
+/* --- Titulares ----------------------------------------------------------- */
+h1, h2 {
+  font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  font-weight: 400; letter-spacing: -0.01em; line-height: 1.12;
+}
+h1 { font-size: clamp(1.9rem, 5vw, 3rem); margin: 10px 0 0; }
+h2 { font-size: clamp(1.45rem, 3.4vw, 2.1rem); margin: 56px 0 14px; }
+h3 { font-size: 17px; font-weight: 600; margin: 30px 0 6px; }
+
+.antetitulo {
+  margin: 0; font-size: 11px; font-weight: 500;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--clave);
+}
+.actualizado { color: var(--ink-secondary); font-size: 13px; margin: 14px 0 0; }
+
+main { padding: 44px 0 72px; }
+p { margin: 0 0 18px; }
+a { color: var(--clave); }
+strong { font-weight: 600; }
+.clave { color: var(--clave); font-weight: 500; }
+
+/* --- La respuesta corta · el bloque que una IA se lleva entero ----------- */
+.respuesta {
+  background: var(--surface-subtle);
+  border-left: 3px solid var(--clave);
+  padding: 22px 24px; margin: 30px 0 0; border-radius: 0 10px 10px 0;
+}
+.respuesta p { margin: 0; font-size: 18px; line-height: 1.6; }
+.respuesta p + p { margin-top: 14px; }
+
+/* --- Tabla de opciones --------------------------------------------------- */
+/* `table-layout: fixed` no es un adorno: sin él las tres columnas se reparten
+   por el ancho de su contenido, la tabla se sale de los 760 px del envoltorio
+   y, como el body lleva `overflow-x: hidden`, la tercera columna no es que se
+   desborde: desaparece. Se vio en la primera captura. */
+.tabla {
+  width: 100%; table-layout: fixed; border-collapse: collapse;
+  margin: 24px 0 8px; font-size: 15px; hyphens: auto; overflow-wrap: break-word;
+}
+.tabla col.c1 { width: 30%; }
+.tabla col.c2 { width: 35%; }
+.tabla col.c3 { width: 35%; }
+.tabla th, .tabla td {
+  text-align: left; vertical-align: top;
+  padding: 14px 14px 14px 0; border-bottom: 1px solid var(--line-soft);
+}
+.tabla th {
+  font-size: 11px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.12em; color: var(--ink-secondary);
+}
+.tabla td:first-child { font-weight: 600; }
+@media (max-width: 640px) {
+  .tabla, .tabla tbody, .tabla tr, .tabla td { display: block; width: 100%; }
+  .tabla { table-layout: auto; }
+  .tabla colgroup { display: none; }
+  .tabla thead { display: none; }
+  .tabla tr { border-bottom: 1px solid var(--line-soft); padding: 12px 0; }
+  .tabla td { border: 0; padding: 2px 0; }
+  .tabla td:first-child { width: auto; font-size: 17px; }
+  .tabla td[data-r]::before {
+    content: attr(data-r); display: block;
+    font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--ink-secondary); margin-top: 8px;
+  }
+}
+
+ul, ol { margin: 0 0 18px; padding-left: 22px; }
+li { margin-bottom: 8px; }
+
+.ficha {
+  border: 1px solid var(--line-firm); border-radius: 12px;
+  padding: 24px; margin: 28px 0; background: var(--surface-base);
+}
+.ficha h3 { margin-top: 0; }
+
+.nota {
+  background: var(--surface-terracota); border-radius: 10px;
+  padding: 18px 20px; font-size: 15px; margin: 26px 0;
+}
+.nota p:last-child { margin-bottom: 0; }
+
+/* --- Preguntas ----------------------------------------------------------- */
+.pregunta { border-top: 1px solid var(--line-soft); padding: 18px 0 2px; }
+.pregunta h3 { margin: 0 0 6px; }
+.pregunta p { font-size: 15px; color: var(--ink-secondary); }
+
+/* --- El cierre ----------------------------------------------------------- */
+.cierre {
+  background: var(--surface-dark); color: var(--ink-claro);
+  border-radius: 14px; padding: 34px 28px; margin: 56px 0 0; text-align: center;
+}
+.cierre h2 { margin: 0 0 10px; color: var(--ink-claro); }
+.cierre p { color: #d8d0c6; font-size: 16px; }
+.cierre .clave { color: var(--clave-oscuro); }
+.boton {
+  display: inline-block; margin-top: 10px;
+  background: var(--ink-claro); color: var(--surface-dark);
+  text-decoration: none; font-weight: 600; font-size: 16px;
+  padding: 13px 28px; border-radius: 9999px;
+  transition: background 200ms ease;
+}
+.boton:hover { background: #ffffff; }
+
+/* --- Pie ----------------------------------------------------------------- */
+.pie {
+  border-top: 1px solid var(--line-soft); padding: 26px 0 40px;
+  font-size: 13px; color: var(--ink-secondary);
+}
+.pie .envoltorio { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; }
+.pie ul { display: flex; gap: 16px; list-style: none; margin: 0; padding: 0; }
+.pie a { color: var(--ink-secondary); text-decoration: none; }
+.pie a:hover { color: var(--clave); }

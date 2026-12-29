@@ -1,0 +1,76 @@
+# robots.txt · lebusha.com
+# Escrito el 30 de noviembre de 2026.
+#
+# DECISIÓN: se permite todo — buscadores, asistentes de IA y entrenamiento.
+# El porqué está en referencia/publicar-y-ser-citable.md: hoy no hay nada que
+# proteger y sí mucho que ganar en que el nombre circule. El día que haya
+# material propio que no se quiera regalar, se cierra SOLO el entrenamiento
+# (GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended) y se deja la
+# búsqueda abierta. Son dos familias distintas y el error caro es confundirlas:
+# bloquear la búsqueda es desaparecer de las respuestas.
+#
+# Esto sustituye al robots.txt que traía de serie el "Coming Soon" de
+# Squarespace, que terminaba en "User-agent: * / Disallow: /" y bloqueaba
+# además 27 agentes de IA, Googlebot incluido.
+#
+# ⚠️ Los nombres de los agentes envejecen. Los de OpenAI y Anthropic están
+# comprobados contra su documentación el 30 nov 2026. Revisar una vez al año.
+# Tokens ya retirados que siguen circulando en listas viejas y que NO van aquí:
+# anthropic-ai, Claude-Web.
+
+User-agent: *
+Allow: /
+
+# ---------------------------------------------------------------------------
+# BÚSQUEDA Y CONSULTA · son los que deciden si te citan. Explícitos a propósito,
+# para que ningún valor por defecto futuro los cierre sin que nadie se entere.
+# ---------------------------------------------------------------------------
+
+# Búsqueda de Google y sus respuestas de IA. El más importante de todos.
+User-agent: Googlebot
+Allow: /
+
+# Alimenta a Bing y a Copilot.
+User-agent: Bingbot
+Allow: /
+
+# Decide si lebusha.com sale en las respuestas de búsqueda de ChatGPT.
+User-agent: OAI-SearchBot
+Allow: /
+
+# Va a buscar la página cuando un usuario de ChatGPT lo pide.
+User-agent: ChatGPT-User
+Allow: /
+
+# Indexa para las respuestas de Claude.
+User-agent: Claude-SearchBot
+Allow: /
+
+# Busca la página cuando alguien pregunta en Claude.
+User-agent: Claude-User
+Allow: /
+
+# Navegadores alojados por Anthropic que actúan por encargo de un usuario.
+User-agent: Claude-Agent
+Allow: /
+
+# Perplexity.
+User-agent: PerplexityBot
+Allow: /
+
+# Búsqueda de Apple.
+User-agent: Applebot
+Allow: /
+
+# Valida las páginas de destino de los anuncios en ChatGPT. Si algún día se
+# anuncia ahí, sin esto el anuncio no pasa la revisión.
+User-agent: OAI-AdsBot
+Allow: /
+
+# ---------------------------------------------------------------------------
+# ENTRENAMIENTO · permitidos por la regla general de arriba. Para cerrarlos sin
+# perder visibilidad, cambiar su Allow por Disallow y no tocar los de arriba:
+#   GPTBot · ClaudeBot · CCBot · Google-Extended · Applebot-Extended
+# ---------------------------------------------------------------------------
+
+Sitemap: https://lebusha.com/sitemap.xml

@@ -1,0 +1,21 @@
+# Cabeceras para Netlify y Cloudflare Pages. Vercel las ignora sin romper nada.
+#
+# Sin esto, robots.txt se sirve como text/plain sin codificación declarada y el
+# navegador asume windows-1252: las tildes de los comentarios se ven rotas. No
+# afecta a los rastreadores —las directivas son ASCII y la norma ya asume
+# UTF-8— pero sí a cualquiera que abra el archivo para leerlo.
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/vsl.mp4
+  Cache-Control: public, max-age=31536000, immutable
+
+/vsl-poster.jpg
+  Cache-Control: public, max-age=31536000, immutable
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8

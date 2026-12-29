@@ -1,0 +1,5 @@
+# Esto es salida de build: se sube byte a byte, sin que Git toque los finales
+# de línea. Sin esta línea, en Windows Git convierte LF a CRLF al sacar los
+# archivos y luego el build los vuelve a escribir con LF: cada compilación
+# aparecería como un cambio en archivos que nadie ha tocado.
+* -text

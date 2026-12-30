@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  sitemap.xml · lebusha.com · 30 de noviembre de 2026.
+  sitemap.xml · lebusha.com · 30 de diciembre de 2026.
 
-  La portada y las tres páginas legales. Cuando existan páginas por asunto
-  —que es el propio método aplicado a LEBUSHA: una página por pregunta— se
-  añaden aquí con su fecha, y se actualiza lastmod al publicar cada cambio.
+  Ocho URL: la portada, las seis páginas por asunto —que es el propio método
+  aplicado a LEBUSHA: una página por pregunta— y la de quién soy. Las tres
+  páginas legales quedan fuera a propósito: no se buscan, no se posicionan.
+  Cada nueva página se añade aquí con su fecha, y lastmod se actualiza al
+  publicar cada cambio.
 
   Va enlazado desde robots.txt.
 -->

@@ -25,7 +25,8 @@
 <meta name="twitter:image" content="https://lebusha.com/og-lebusha.png" />
 
 <link rel="stylesheet" href="/articulo.css" />
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -42,7 +43,9 @@
         "@id": "https://lebusha.com/captar-clientes-internacionales-despacho.html"
       },
       "url": "https://lebusha.com/captar-clientes-internacionales-despacho.html",
-      "image": "https://lebusha.com/og-lebusha.png",
+      "image": {
+        "@id": "https://lebusha.com/#imagen"
+      },
       "author": {
         "@id": "https://lebusha.com/#guadalupe"
       },
@@ -142,9 +145,103 @@
           "item": "https://lebusha.com/captar-clientes-internacionales-despacho.html"
         }
       ]
+    },
+    {
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "@id": "https://lebusha.com/#lebusha",
+      "name": "LEBUSHA",
+      "alternateName": [
+        "LEBUSHA Legal Growth",
+        "LEBUSHA · Legal Growth",
+        "Lebusha"
+      ],
+      "url": "https://lebusha.com/",
+      "email": "guadalupe@lebusha.com",
+      "description": "LEBUSHA Legal Growth trabaja con despachos de abogados y asesorías fiscales españolas con cliente internacional: diagnostica de dónde sale hoy cada consulta, construye las páginas por asunto y por idioma que faltan y dirige la captación mes a mes.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://lebusha.com/logo-lebusha.svg",
+        "caption": "LEBUSHA · Legal Growth"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "availableLanguage": [
+        "es",
+        "en",
+        "fr",
+        "de",
+        "it"
+      ],
+      "founder": {
+        "@id": "https://lebusha.com/#guadalupe"
+      },
+      "makesOffer": {
+        "@type": "Offer",
+        "itemOffered": {
+          "@id": "https://lebusha.com/#sistema"
+        }
+      },
+      "sameAs": [
+        "https://www.instagram.com/lebushasociety/",
+        "https://www.threads.com/@lebushasociety",
+        "https://www.linkedin.com/in/guadalupepasillas-captacionclientes/"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://lebusha.com/#sistema",
+      "name": "Sistema de Encargos Previsibles",
+      "description": "La estructura que LEBUSHA instala en despachos de abogados y asesorías fiscales de España para que el cliente internacional de alto valor llegue filtrado, cualificado y en su idioma.",
+      "provider": {
+        "@id": "https://lebusha.com/#lebusha"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lebusha.com/#guadalupe",
+      "name": "Guadalupe Pasillas",
+      "url": "https://lebusha.com/",
+      "jobTitle": "Fundadora de LEBUSHA Legal Growth",
+      "email": "guadalupe@lebusha.com",
+      "worksFor": {
+        "@id": "https://lebusha.com/#lebusha"
+      },
+      "description": "Fundadora de LEBUSHA. Tiene el Grado en Derecho; no ejerce la abogacía.",
+      "sameAs": [
+        "https://www.linkedin.com/in/guadalupepasillas-captacionclientes/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://lebusha.com/#web",
+      "url": "https://lebusha.com/",
+      "name": "LEBUSHA",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://lebusha.com/#lebusha"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://lebusha.com/#imagen",
+      "url": "https://lebusha.com/og-lebusha.png",
+      "contentUrl": "https://lebusha.com/og-lebusha.png",
+      "width": 1200,
+      "height": 630,
+      "caption": "LEBUSHA · Legal Growth para despachos y asesorías con cliente internacional"
     }
   ]
-}</script>
+}
+</script>
 </head>
 <body>
 

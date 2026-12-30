@@ -40,24 +40,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lebusha.com/aviso-legal.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://lebusha.com/privacidad.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://lebusha.com/cookies.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
     <loc>https://lebusha.com/movilidad-teletrabajo-captar-clientes-despacho.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>

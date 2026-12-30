@@ -7,18 +7,31 @@
    portada, que es lo que permite que no haya banner de cookies.
    ========================================================================= */
 
+
+/* 30 dic · la misma combinación que la portada, copiada de Rosewood Villa
+   Magna: Playfair en todo lo que se lee de corrido y en los titulares, Inter
+   en versales para marca, menú, rótulos y botones. Dos letras, no tres. */
 @font-face {
-  font-family: 'Instrument Serif';
-  src: url('/fonts/instrumentserif-400-latin.woff2') format('woff2');
-  font-weight: 400;
+  font-family: 'Playfair';
+  src: url('/fonts/playfair-var-latin.woff2') format('woff2-variations');
+  font-weight: 300 500;
   font-style: normal;
   font-display: swap;
 }
 
+/* 30 dic · JOST, en el papel de Engravers Gothic.
+   Villa Magna pone Engravers Gothic Bold en el logotipo, el menú, los botones
+   y los rótulos: una gótica GEOMÉTRICA, monolineal, solo versales. Se probó
+   antes con Inter y no es lo mismo: Inter es una grotesca —la O es un óvalo
+   apretado, la S tiene remates de palo seco— y al lado del logotipo de
+   Rosewood se nota enseguida.
+   Jost es un revival de Futura: la O es un círculo, el trazo no engorda en las
+   curvas y las versales tienen el mismo aire grabado. Es libre (SIL OFL) y
+   variable, un solo archivo de 26 KB para todos los pesos. */
 @font-face {
-  font-family: 'Inter';
-  src: url('/fonts/inter-var-latin.woff2') format('woff2-variations');
-  font-weight: 300 600;
+  font-family: 'Jost';
+  src: url('/fonts/jost-var-latin.woff2') format('woff2-variations');
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
@@ -48,7 +61,7 @@ body {
   margin: 0;
   background: var(--surface-base);
   color: var(--ink-primary);
-  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'Playfair', Georgia, 'Times New Roman', serif;
   font-size: 17px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -68,6 +81,9 @@ body {
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
   max-width: 1200px;
 }
+.marca, .marca small, .antetitulo, .boton, .volver, .pie {
+  font-family: 'Jost', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
 .marca {
   color: var(--ink-claro); text-decoration: none;
   font-size: 15px; font-weight: 500; letter-spacing: 0.22em;
@@ -76,14 +92,21 @@ body {
   display: block; font-size: 9px; letter-spacing: 0.18em;
   color: var(--clave-oscuro); text-transform: uppercase; margin-top: 2px;
 }
-.volver { color: #cfc6bb; text-decoration: none; font-size: 13px; }
+/* En Villa Magna todo lo que es navegación va en versales muy abiertas.
+   Aquí son el «volver» de la barra y los enlaces del pie. */
+.volver, .pie ul a {
+  text-transform: uppercase; letter-spacing: 0.14em;
+  font-size: 11px; font-weight: 500;
+}
+.volver { color: #cfc6bb; text-decoration: none; }
 .volver:hover { color: var(--ink-claro); }
 
 /* --- Titulares ----------------------------------------------------------- */
-h1, h2 {
-  font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+h1, h2, h3 {
+  font-family: 'Playfair', Georgia, 'Times New Roman', serif;
   font-weight: 400; letter-spacing: -0.01em; line-height: 1.12;
 }
+h1 { font-weight: 300; }
 h1 { font-size: clamp(1.9rem, 5vw, 3rem); margin: 10px 0 0; }
 h2 { font-size: clamp(1.45rem, 3.4vw, 2.1rem); margin: 56px 0 14px; }
 h3 { font-size: 17px; font-weight: 600; margin: 30px 0 6px; }
@@ -176,8 +199,9 @@ li { margin-bottom: 8px; }
 .boton {
   display: inline-block; margin-top: 10px;
   background: var(--ink-claro); color: var(--surface-dark);
-  text-decoration: none; font-weight: 600; font-size: 16px;
-  padding: 13px 28px; border-radius: 9999px;
+  text-decoration: none; font-weight: 500; font-size: 14px;
+  text-transform: uppercase; letter-spacing: 0.1em;
+  padding: 14px 30px; border-radius: 9999px;
   transition: background 200ms ease;
 }
 .boton:hover { background: #ffffff; }

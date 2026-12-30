@@ -8,9 +8,10 @@
 
 El sistema se llama **Encargos Previsibles**. Son tres piezas, y en este orden:
 
-1. **El diagnóstico** — sobre los registros del propio despacho: qué asuntos
+1. **Diagnóstico** — sobre los registros del propio despacho: qué asuntos
    internacionales le están dando dinero y cuáles se lo están quitando.
-2. **Las páginas** — una por asunto y por idioma, en el dominio del despacho.
+2. **Conversión** — la web, las redes y la publicidad del despacho apuntando al
+   mismo sitio, con una página por asunto y por idioma en su propio dominio.
 3. **El filtro** — test de requisitos y cuestionario corto antes de la agenda
    del socio.
 
@@ -56,17 +57,18 @@ respuesta escrita por una IA. Si de ese despacho no hay nada publicado sobre ese
 asunto en ese idioma, no hay nada que citar, y el encargo lo firma otro. El boca
 a boca sigue funcionando, pero no se mide, no se puede pedir ni delegar.
 
-## El sistema, en tres pasos
+## Las tres piezas, en este orden
 
 1. **Diagnóstico** — Trabajo de pago, con alcance cerrado y fecha de entrega,
    sobre los registros del propio despacho del último año: de dónde salió cada
    consulta internacional, qué asunto deja más margen por hora, el techo de lo
    que se puede gastar en atraer cada uno y en qué paso se pierden las que no
    acabaron en encargo. Es lo primero y no se salta.
-2. **Demanda** — Una página por servicio y por idioma, no una web general en
+2. **Conversión** — La web, las redes y la publicidad del despacho apuntando al
+   mismo sitio: una página por servicio y por idioma, no una web general en
    inglés. Escritas sobre lo que el despacho ya sabe, firmadas por él y alojadas
    en su propio dominio.
-3. **Conversión** — Un filtro antes de la llamada: test de requisitos y
+3. **El filtro** — Un filtro antes de la llamada: test de requisitos y
    cuestionario corto, para que a la agenda llegue solo quien cumple los
    requisitos y puede pagar. Un filtro, no un megáfono.
 

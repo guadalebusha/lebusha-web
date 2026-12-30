@@ -28,7 +28,7 @@ Lo que persigue el sistema, dicho sin tecnicismos:
 
 - Que a la agenda del socio llegue solo quien cumple los requisitos y puede pagar.
 - Menos horas perdidas en consultas que no acaban en encargo.
-- Encargos de mayor ticket, en las materias que el diagnóstico señala como rentables.
+- Encargos de mayor importe, en las materias que el diagnóstico señala como rentables.
 
 No garantiza un número de consultas ni de clientes: eso depende de cada despacho,
 de su capacidad de respuesta y de su mercado.
@@ -108,3 +108,18 @@ cuándo, y que a fin de mes se sepa de dónde salió cada consulta.
 - [LinkedIn de Guadalupe Pasillas](https://www.linkedin.com/in/guadalupepasillas-captacionclientes/)
 - [Instagram de LEBUSHA](https://www.instagram.com/lebushasociety/)
 - [Threads de LEBUSHA](https://www.threads.com/@lebushasociety)
+
+## Páginas por asunto
+
+Una por materia, escritas para socios de despacho y asesoría, no para el
+cliente final. Cada una enseña lo que esa persona escribe de verdad en el
+buscador y por qué el despacho no aparece.
+
+- Ley Beckham, régimen de impatriados:
+  https://lebusha.com/ley-beckham-captar-clientes-despacho.html
+- No residentes con inmueble en España:
+  https://lebusha.com/no-residentes-captar-clientes-despacho.html
+- Herencias transfronterizas:
+  https://lebusha.com/herencias-transfronterizas-captar-clientes-despacho.html
+- Quién puede ayudarte a captar clientes internacionales (panorama):
+  https://lebusha.com/captar-clientes-internacionales-despacho.html

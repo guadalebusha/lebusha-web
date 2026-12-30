@@ -10,12 +10,31 @@
 
   Va enlazado desde robots.txt.
 -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://lebusha.com/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <!-- 30 dic · el VSL, declarado aquí además de en el JSON-LD de la página.
+         Search Console decía "0 vídeos descubiertos" con el VideoObject ya
+         puesto: esta es la vía directa para que Google lo indexe y la portada
+         pueda salir con miniatura de vídeo en los resultados.
+         El vídeo se sirve desde lebusha.com. El de YouTube es el mismo, y eso
+         lo dice el sameAs del VideoObject, no este sitemap: un vídeo se
+         declara en el sitemap del sitio donde se reproduce. -->
+    <video:video>
+      <video:thumbnail_loc>https://lebusha.com/vsl-poster.jpg</video:thumbnail_loc>
+      <video:title>Por qué el cliente internacional acaba en otro despacho</video:title>
+      <video:description>Guadalupe Pasillas explica por qué un despacho español con práctica internacional pierde encargos que podría firmar, y qué estructura hace que esas consultas lleguen a su mesa.</video:description>
+      <video:content_loc>https://lebusha.com/vsl.mp4</video:content_loc>
+      <video:duration>251</video:duration>
+      <video:publication_date>2026-12-30T14:49:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
   </url>
   <url>
     <loc>https://lebusha.com/captar-clientes-internacionales-despacho.html</loc>

@@ -1,6 +1,6 @@
 # LEBUSHA
 
-> Legal Growth Partner de despachos de abogados y asesorías fiscales españolas
+> Legal Growth para despachos de abogados y asesorías fiscales españolas
 > con cliente internacional. Diagnostica de dónde sale hoy cada consulta,
 > construye las páginas por asunto y por idioma que faltan e instala el filtro
 > que decide quién llega a la agenda del despacho. No es una agencia de
